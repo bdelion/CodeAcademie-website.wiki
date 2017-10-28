@@ -9,5 +9,6 @@ Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github
 * HTML5 et la vidéo : [La balise <vidéo>](https://docteurhtml5.com/html5/balise-video/)
 * _**2 autres balises à découvrir**_ : [details & summary](https://www.alsacreations.com/article/lire/1335-html5-details-summary.html)
 * _**Un template à voir**_ : [Boilerplate](https://www.alsacreations.com/astuce/lire/1110-HTML5-Boilerplate-un-template-puissant-et-complet.html)
+* _**HTML5 se dévoile**_ : [les nouveautées](https://www.alsacreations.com/article/lire/750-HTML5-nouveautes.html)
 ## Liens issus des cours
 * Structurer sa page : [OpenClassrooms](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/structurer-sa-page)
