@@ -12,3 +12,5 @@ Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github
 * _**HTML5 se dévoile**_ : [les nouveautées](https://www.alsacreations.com/article/lire/750-HTML5-nouveautes.html)
 ## Liens issus des cours
 * Structurer sa page : [OpenClassrooms](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/structurer-sa-page)
+## Pense bête
+* Box model : ![Représentation du "Box model"](https://api.sololearn.com/DownloadFile?id=3013)
