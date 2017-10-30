@@ -14,3 +14,7 @@ Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github
 * Structurer sa page : [OpenClassrooms](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/structurer-sa-page)
 ## Pense bête
 * Box model : ![Représentation du "Box model"](https://api.sololearn.com/DownloadFile?id=3013)
+* Polices de caractères :
+une petite règle à priori à appliquer ou qui s'applique sur les sites
+   1. Sans serif (sans empattement) pour le contenu
+   1. Serif (avec) pour les titres
