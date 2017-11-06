@@ -7,6 +7,7 @@ Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github
 * HTML5 - Les métadonnées (Metatags) : [TrucsWeb](http://www.trucsweb.com/tutoriels/html/tw210/)
 * Les boîtes "flexibles" en CSS3 : [CSS3 Flexbox Layout module](https://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html)
 * HTML5 et la vidéo : [La balise <vidéo>](https://docteurhtml5.com/html5/balise-video/)
+* Un exemple de vidéo : http://sample-videos.com/video/mp4/720/big_buck_bunny_720p_1mb.mp4
 * _**2 autres balises à découvrir**_ : [details & summary](https://www.alsacreations.com/article/lire/1335-html5-details-summary.html)
 * _**Un template à voir**_ : [Boilerplate](https://www.alsacreations.com/astuce/lire/1110-HTML5-Boilerplate-un-template-puissant-et-complet.html)
 * _**HTML5 se dévoile**_ : [les nouveautées](https://www.alsacreations.com/article/lire/750-HTML5-nouveautes.html)
