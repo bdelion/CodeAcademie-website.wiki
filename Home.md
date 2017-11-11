@@ -1,5 +1,7 @@
 # Welcome to the website wiki!
 Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github.io/website/)
+## A lire
+* Utilisation de boîtes flexibles de CSS : [developper.mozilla](https://developer.mozilla.org/fr/docs/Web/CSS/Disposition_flexbox_CSS/Utilisation_des_flexbox_en_CSS)
 ## Liens
 * Création d'un avatar : [FaceYourManga](http://www.faceyourmanga.com/editmangatar.php)
 * Documentation sur les balises : [w3schools](https://www.w3schools.com/)
