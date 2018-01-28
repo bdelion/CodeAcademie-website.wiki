@@ -1,10 +1,17 @@
 # Bienvenue sur le wiki website !
 Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github.io/website/)
-## Liens
+
+## Liens cours
+* Cours HTML, CSS, JavaScipt, ... : [w3schools](https://www.w3schools.com/)
+
+## Liens divers
 * Création d'un avatar : [FaceYourManga](http://www.faceyourmanga.com/editmangatar.php)
-* Documentation sur les balises : [w3schools](https://www.w3schools.com/)
 * Choix des couleurs : [Flat UI](https://flatuicolors.com/) ou [Coolors](https://coolors.co/)
-* HTML5 - Les métadonnées (Metatags) : [TrucsWeb](http://www.trucsweb.com/tutoriels/html/tw210/)
+
+
+
+
+
 * Les boîtes "flexibles" en CSS3 : [CSS3 Flexbox Layout module](https://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html)
 * HTML5 et la vidéo : [La balise <vidéo>](https://docteurhtml5.com/html5/balise-video/)
 * Un exemple de vidéo : http://sample-videos.com/video/mp4/720/big_buck_bunny_720p_1mb.mp4
