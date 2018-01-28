@@ -3,15 +3,12 @@ Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github
 
 ## Liens cours
 * Cours HTML, CSS, JavaScipt, ... : [w3schools](https://www.w3schools.com/)
+* Structurer sa page : [OpenClassrooms](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/)
 
 ## Liens divers
 * Création d'un avatar : [FaceYourManga](http://www.faceyourmanga.com/editmangatar.php)
 * Choix des couleurs : [Flat UI](https://flatuicolors.com/) ou [Coolors](https://coolors.co/)
-
-
-
-
-
+-----------------
 * Les boîtes "flexibles" en CSS3 : [CSS3 Flexbox Layout module](https://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html)
 * HTML5 et la vidéo : [La balise <vidéo>](https://docteurhtml5.com/html5/balise-video/)
 * Un exemple de vidéo : http://sample-videos.com/video/mp4/720/big_buck_bunny_720p_1mb.mp4
@@ -20,11 +17,3 @@ Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github
 * _**HTML5 se dévoile**_ : [les nouveautées](https://www.alsacreations.com/article/lire/750-HTML5-nouveautes.html)
 * _**Reset StyleSheet**_ : [10+ Best CSS Reset Stylesheets](https://cssauthor.com/css-reset-stylesheets/)
 * _**Un framework CSS simple et léger**_ : [knacss.com feuille de styles CSS sur-vitaminée](https://knacss.com/)
-## Liens issus des cours
-* Structurer sa page : [OpenClassrooms](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/structurer-sa-page)
-## Pense bête
-* Box model : ![Représentation du "Box model"](https://api.sololearn.com/DownloadFile?id=3013)
-* Polices de caractères :
-une petite règle à priori à appliquer ou qui s'applique sur les sites
-   1. Sans serif (sans empattement) pour le contenu
-   1. Serif (avec) pour les titres
