@@ -1,3 +1,4 @@
+* Alsacreatins : [HTML5 se dévoile](https://www.alsacreations.com/article/lire/750-HTML5-nouveautes.html)
 * TrucsWeb : [HTML5 - Les métadonnées (Metatags)](http://www.trucsweb.com/tutoriels/html/tw210/)
 ## Vidéos :
 * docteurhtml5 : [HTML5 et la vidéo](https://docteurhtml5.com/html5/balise-video/)
@@ -7,4 +8,4 @@
 * http://www.trucsweb.com/tutoriels/javascript/tw323/
 * https://openclassrooms.com/forum/sujet/envoi-de-formulaire-par-mailto-82881
 ## Détails de balises :
-* alsacreations : [HTML5 : Les éléments <details> et <summary>](https://www.alsacreations.com/article/lire/1335-html5-details-summary.html)
+* alsacreations : [HTML5 : Les éléments \<details\> et \<summary\>](https://www.alsacreations.com/article/lire/1335-html5-details-summary.html)
