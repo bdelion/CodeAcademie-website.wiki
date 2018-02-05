@@ -1,0 +1,1 @@
+* What Web Can Do Today : [Une vue d'ensemble de l'intégration des API HTML5 avec les périphériques](https://whatwebcando.today/)
