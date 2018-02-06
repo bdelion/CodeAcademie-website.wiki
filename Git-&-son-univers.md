@@ -22,6 +22,21 @@ ce qui donne par exemple
      2  Bertrand DELION
      1  St<C3><A9>phane DAVIET
 ```
+* Afficher un résumé des commits entre 2 dates :
+```
+git shortlog --since="01 Jan 2018" --before="01 Feb 2018"
+```
+ce qui donne par exemple
+```
+bertrand.delion (7):
+      Corrections pour mise en flex
+      dans les fichiers de 'sauvegarde'
+      Menage dans les fichiers images
+      Correction logo path
+      Menage dans les fichiers de style 'sauvegarde'
+      Cours du 15/01/2018
+      Cours du 22/01/2018
+```
 * Comparer le dépôt local avec le distant :
 ```
 git diff origin/master
