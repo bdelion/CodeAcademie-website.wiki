@@ -12,6 +12,16 @@ ce qui donne par exemple
 origin  https://github.com/bdelion/website (fetch)
 origin  https://github.com/bdelion/website (push)
 ```
+* Afficher le nombre commit par utilisateur :
+```
+git shortlog -sn
+```
+ce qui donne par exemple
+```
+    38  bertrand.delion
+     2  Bertrand DELION
+     1  St<C3><A9>phane DAVIET
+```
 * Comparer le dépôt local avec le distant :
 ```
 git diff origin/master
