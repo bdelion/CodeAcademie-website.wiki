@@ -64,31 +64,4 @@ index ac0e67e..9ecdb3c 100644
        <ul>
 -        <li><a href="/">Accueil</a></li>
 +        <li><a href="index.html">Accueil</a></li>
-         <li><a href="#">Actu</a></li>
-         <li><a href="#">Tableau</a></li>
--        <li><a href="/cours/20171019.html" target="_blank">Cours du 19/10/2017</a></li>
-+        <li><a href="cours/20171019.html" target="_blank">Cours du 19/10/2017</a></li>
-         <li><a href="#">A propos</a></li>
-         <li class="selected">Nous contactez</li>
-       </ul>
-@@ -57,13 +53,48 @@
-           <h4>N'h<C3><A9>sitez pas <C3><A0> nous laisser un message ci-dessous!</h4>
-         </div>
-         <!-- mailto:bertrand.delion@free.fr?subject=[Code Acad<C3><A9>mie] Demande d'information -->
--        <form action="http://requestbin.fullcontact.com/1jeowrw1" enctype="text/plain" onsubmit="location.href='http://requestbin.fullcontact.com/1jeowrw1?inspect';" method="post">
-+        <form action="http://requestbin.fullcontact.com/tcy7sytc" enctype="text/plain" onsubmit="location.href='http://requestbin.fullcontact.com/tcy7sytc?inspect';" method="post">
-           <fieldset>
--            <legend>Information <C3><A9>tat civil </legend><label for="nom" class="icon-user">Nom</label><input type="text" name="nom" id="nom" required placeholder="Votre Nom" /><label for="prenom" class="icon-user">Pr<C3><A9>nom</label><input type
--              required placeholder="Votre Pr<C3><A9>nom" />
--            <p>Sexe <input type="radio" name="sexe" id="homme" value="homme" /><label for="homme" class="icon-homme">Homme</label><input type="radio" name="sexe" id="femme" value="femme" /><label for="femme" class="icon-femme">Femme</label></p><labe
--              class="icon-birthday">Date de naissance</label><input type="date" name="datenaissance" id="datenaissance" required="required" placeholder="jj/mm/aaaa" />
--            <!-- <label for="paysnaissance" class="icon-pays">Votre pays de naissance</label><select name="pays" id="pays"><optgroup label="Europe"><option value="espagne">Espagne</option><option value="france" selected>France</option><option value=
-+            <legend>Informations personnelles</legend>
-+            <label for="nom">Nom</label><input type="text" name="nom" id="nom" required placeholder="Votre Nom" />
-+            <label for="prenom">Pr<C3><A9>nom</label><input type="text" name="prenom" id="prenom" required placeholder="Votre Pr<C3><A9>nom" />
-+            <fieldset>
-+              <legend>Sexe</legend>
-+              <input type="radio" name="sexe" id="homme" value="homme" /><label for="homme">Homme</label>
-+              <input type="radio" name="sexe" id="femme" value="femme" /><label for="femme">Femme</label>
-+            </fieldset>
 ```
