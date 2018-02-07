@@ -3,6 +3,35 @@
 * fbouquet : [Tutoriel d'utilisation de Git et Github](https://github.com/fbouquet/sogifty/wiki/Tutoriel-d%27utilisation-de-Git-et-Github)
 * OpenClassrooms : [Gérez votre code avec Git et GitHub](https://openclassrooms.com/courses/gerer-son-code-avec-git-et-github)
 ## Commandes utiles :
+* Afficher la branche local sur laquelle on travaille :
+```
+git status -sb
+```
+ce qui donne par exemple
+```
+## contact-evol-local
+```
+* Afficher les branches locales :
+```
+git banch -vv
+```
+ce qui donne par exemple
+```
+* contact-evol-local 3fa58f6 Import des polices de caracteres dans les fichiers CSS & Mise en forme de l'entete du formulaire de Contact
+  master             b55c0c5 [origin/master] Correction path fond formulaire de contact & reprise readme.md
+
+```
+* Afficher les branches locales et distantes cassociées :
+```
+git banch -av
+```
+ce qui donne par exemple
+```
+* contact-evol-local    3fa58f6 Import des polices de caracteres dans les fichiers CSS & Mise en forme de l'entete du formulaire de Contact
+  master                b55c0c5 Correction path fond formulaire de contact & reprise readme.md
+  remotes/origin/HEAD   -> origin/master
+  remotes/origin/master b55c0c5 Correction path fond formulaire de contact & reprise readme.md
+```
 * Afficher les URLs des dépôts distants :
 ```
 git remote -v
