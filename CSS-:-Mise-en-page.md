@@ -21,6 +21,7 @@
 ## Flex :
   * developper.mozilla : [Utilisation de boîtes flexibles de CSS](https://developer.mozilla.org/fr/docs/Web/CSS/Disposition_flexbox_CSS/Utilisation_des_flexbox_en_CSS)
   * alsacreations : [CSS3 Flexbox Layout module](https://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html)
+  * w3schools : [CSS Flexible Box Layout Module](https://www.w3schools.com/css/css3_flexbox.asp)
 
 ## Reset StyleSheet :
   * cssauthor : [10+ Best CSS Reset Stylesheets](https://cssauthor.com/css-reset-stylesheets/)
