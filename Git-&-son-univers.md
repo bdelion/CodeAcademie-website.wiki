@@ -5,6 +5,30 @@
    * [Gérez votre code avec Git et GitHub](https://openclassrooms.com/courses/gerer-son-code-avec-git-et-github)
    * [Gérez vos codes source avec Git](https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git)
 ## Commandes utiles :
+* Afficher la configuration globale de Git :
+```
+git config -l
+```
+ce qui donne par exemple
+```
+user.name=bertrand.delion
+user.email=bertrand.delion@free.fr
+alias.lg=log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all
+alias.lc=oneline ORIG_HEAD.. --stat --no-merges
+core.repositoryformatversion=0
+core.filemode=true
+core.bare=false
+core.logallrefupdates=true
+remote.origin.url=https://github.com/bdelion/website
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+branch.master.remote=origin
+branch.master.merge=refs/heads/master
+```
+* Paramétrer son nom et son adresse e-mail :
+```
+git config --global user.name "Bertrand DELION"
+git config --global user.email bertrand.delion@free.fr
+```
 * Afficher la branche local sur laquelle on travaille :
 ```
 git status -sb
