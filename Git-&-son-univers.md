@@ -122,3 +122,7 @@ index ac0e67e..9ecdb3c 100644
 -        <li><a href="/">Accueil</a></li>
 +        <li><a href="index.html">Accueil</a></li>
 ```
+* Poussez une branche sur le dépôt distant :
+```
+git push origin [name_of_your_new_branch]
+```
