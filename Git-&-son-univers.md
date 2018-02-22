@@ -4,6 +4,8 @@
 * OpenClassrooms :
    * [Gérez votre code avec Git et GitHub](https://openclassrooms.com/courses/gerer-son-code-avec-git-et-github)
    * [Gérez vos codes source avec Git](https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git)
+## Tester Git en ligne :
+* CodeSchool : [tryGit](https://try.github.io)
 ## Commandes utiles :
 * Afficher la configuration globale de Git :
 ```
