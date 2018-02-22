@@ -1,2 +1,2 @@
-# REACT
-* [Create React App Build Status](https://github.com/facebook/create-react-app)
+## REACT
+* [Create React App](https://github.com/facebook/create-react-app)
