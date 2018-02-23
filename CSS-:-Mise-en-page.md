@@ -19,9 +19,18 @@
       1. Serif (avec) pour les titres
 
 ## Flex :
-  * developper.mozilla : [Utilisation de boîtes flexibles de CSS](https://developer.mozilla.org/fr/docs/Web/CSS/Disposition_flexbox_CSS/Utilisation_des_flexbox_en_CSS)
-  * alsacreations : [CSS3 Flexbox Layout module](https://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html)
-  * w3schools : [CSS Flexible Box Layout Module](https://www.w3schools.com/css/css3_flexbox.asp)
+  * Developper.mozilla :
+    * [Utilisation de boîtes flexibles de CSS](https://developer.mozilla.org/fr/docs/Web/CSS/Disposition_flexbox_CSS/Utilisation_des_flexbox_en_CSS)
+  * Alsacreations :
+    * [CSS3 Flexbox Layout module](https://www.alsacreations.com/tuto/lire/1493-css3-flexbox-layout-module.html)
+  * Openclassrooms :
+    * [Apprenez à créer votre site web avec HTML5 et CSS3](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/la-mise-en-page-avec-flexbox)
+  * w3schools :
+    * [CSS Flexible Box Layout Module](https://www.w3schools.com/css/css3_flexbox.asp)
+  * css-tricks :
+    * [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+  * la-cascade :
+    * [Flexbox, guide complet](https://la-cascade.io/flexbox-guide-complet/)
 
 ## Reset StyleSheet :
   * cssauthor : [10+ Best CSS Reset Stylesheets](https://cssauthor.com/css-reset-stylesheets/)
