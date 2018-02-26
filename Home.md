@@ -8,4 +8,6 @@ Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github
 ## Liens divers
 * Création d'un avatar : [FaceYourManga](http://www.faceyourmanga.com/editmangatar.php)
 * Choix des couleurs : [Flat UI](https://flatuicolors.com/) ou [Coolors](https://coolors.co/)
-* Inspecter les requêtes HTTP : [RequestBin](https://requestb.in/)
+* Inspecter les requêtes HTTP :
+  * [RequestBin Fullcontact](http://requestbin.fullcontact.com/)
+  * [RequestBin](https://requestb.in/)
