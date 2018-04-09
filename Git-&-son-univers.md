@@ -43,7 +43,7 @@ ce qui donne par exemple
 ```
 * Afficher les branches locales :
 ```
-git banch -vv
+git branch -vv
 ```
 ce qui donne par exemple
 ```
@@ -53,7 +53,7 @@ ce qui donne par exemple
 ```
 * Afficher les branches locales et distantes cassociées :
 ```
-git banch -av
+git branch -av
 ```
 ce qui donne par exemple
 ```
