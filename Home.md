@@ -5,6 +5,9 @@ Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github
 * Cours HTML, CSS, JavaScipt, ... : [w3schools](https://www.w3schools.com/)
 * Structurer sa page : [OpenClassrooms](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/)
 
+## Liens Guidelines
+* [Alsacréations](https://github.com/alsacreations/guidelines)
+
 ## Liens divers
 * Création d'un avatar : [FaceYourManga](http://www.faceyourmanga.com/editmangatar.php)
 * Choix des couleurs : [Flat UI](https://flatuicolors.com/) ou [Coolors](https://coolors.co/)
