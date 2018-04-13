@@ -14,3 +14,4 @@ Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github
 * Inspecter les requêtes HTTP :
   * [RequestBin Fullcontact](http://requestbin.fullcontact.com/)
   * [RequestBin](https://requestb.in/)
+* Badges pour illustrer rapidement les status d'un projet : [Shields](http://shields.io/)
