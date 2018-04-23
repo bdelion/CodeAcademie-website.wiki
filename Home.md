@@ -1,5 +1,5 @@
 # Bienvenue sur le wiki website !
-Liens vers ce site : [https://bdelion.github.io/website/](https://bdelion.github.io/website/)
+Liens vers ce site : [https://bdelion.github.io/CodeAcademie-website/](https://bdelion.github.io/CodeAcademie-website/)
 
 ## Liens cours
 * Cours HTML, CSS, JavaScipt, ... : [w3schools](https://www.w3schools.com/)
