@@ -1,4 +1,5 @@
-* Alsacreatins : [HTML5 se dévoile](https://www.alsacreations.com/article/lire/750-HTML5-nouveautes.html)
+* Jaé-thème : [Liste des balises HTML5](https://jaetheme.com/balises-html5/)
+* Alsacreations : [HTML5 se dévoile](https://www.alsacreations.com/article/lire/750-HTML5-nouveautes.html)
 * TrucsWeb : [HTML5 - Les métadonnées (Metatags)](http://www.trucsweb.com/tutoriels/html/tw210/)
 ## Vidéos :
 * docteurhtml5 : [HTML5 et la vidéo](https://docteurhtml5.com/html5/balise-video/)
