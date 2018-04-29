@@ -13,3 +13,5 @@
 * https://openclassrooms.com/forum/sujet/envoi-de-formulaire-par-mailto-82881
 ## Détails de balises :
 * alsacreations : [HTML5 : Les éléments \<details\> et \<summary\>](https://www.alsacreations.com/article/lire/1335-html5-details-summary.html)
+## Divers :
+* Blog Xebia : [HTML5 – Les API JavaScript](http://blog.xebia.fr/2010/03/18/html5-les-api-javascript/)
