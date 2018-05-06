@@ -8,6 +8,17 @@
 * [Lignes de commande principales](https://gist.github.com/aquelito/8596717)
 ## Tester Git en ligne :
 * CodeSchool : [tryGit](https://try.github.io)
+## Ouverture d'un repositorie :
+* A partir d'un dossier existant :
+```bash
+cd existing_folder
+echo "# Test" >> README.md
+git init
+git remote add origin https://github.com/bdelion/Test.git
+git add .
+git commit -m "Initial commit"
+git push -u origin master
+```
 ## Commandes utiles :
 * Afficher la configuration globale de Git :
 ```
