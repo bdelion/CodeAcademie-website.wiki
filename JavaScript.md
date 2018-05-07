@@ -14,5 +14,7 @@
     * [API testing with Jest - Testing async API calls using Jest’s mocking features](https://hackernoon.com/api-testing-with-jest-d1ab74005c0a)
   * Rifky Ali sur Medium.com :
     * [10 Steps How to Automate your API Testing Effectively~](https://medium.com/prismapp/10-steps-how-to-automate-your-api-testing-effectively-af866fba942f)
+
+## Appel API :
   * taniarascia.com :
-    * [10 Steps How to Automate your API Testing Effectively~](https://www.taniarascia.com/how-to-connect-to-an-api-with-javascript/)
+    * [How to Connect to an API with JavaScript ](https://www.taniarascia.com/how-to-connect-to-an-api-with-javascript/)
