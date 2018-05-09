@@ -6,6 +6,9 @@ Liens vers ce site : [https://bdelion.github.io/CodeAcademie-website/](https://b
 * Structurer sa page : [OpenClassrooms](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/)
 * [LabEx](https://labex.io/)
 
+## Liens formation/entretien
+* Tests pour validation de niveau : [LeetCode](https://leetcode.com/)
+
 ## Liens Guidelines
 * [Alsacréations](https://github.com/alsacreations/guidelines)
 
