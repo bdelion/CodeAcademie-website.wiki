@@ -16,6 +16,7 @@ Liens vers ce site : [https://bdelion.github.io/CodeAcademie-website/](https://b
 * [Alsacréations](https://github.com/alsacreations/guidelines)
 
 ## Liens divers
+* Markdown Online Editor : [StackEdit](https://stackedit.io/app#)
 * Création d'un avatar : [FaceYourManga](http://www.faceyourmanga.com/editmangatar.php)
 * Choix des couleurs : [Flat UI](https://flatuicolors.com/) ou [Coolors](https://coolors.co/)
 * Inspecter les requêtes HTTP :
