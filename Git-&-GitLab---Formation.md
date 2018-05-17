@@ -10,3 +10,13 @@
 * https://praecipio.com//pc/pages/viewrecentblogposts.action?key=ae&currentPage=7
 * https://stackoverflow.com/questions/33132082/git-rebase-between-merges-results-in-conflicts-in-completely-unrelated-files
 * http://www.hostingadvice.com/how-to/git-merge-rebase/
+
+# Git schémas
+
+* ![Graph1](https://blog.podrezo.com/wp-content/uploads/2014/09/git-operations.png)
+* ![Graph2](http://2.bp.blogspot.com/-cV5VnaWGWWw/U7KvbXcHvKI/AAAAAAAABjQ/Z1GPENKsTf8/s1600/git+commands.png)
+* ![Graph3](https://pic.pimg.tw/silverwind1982/1483082151-1840902919_n.png)
+* ![Graph4](https://blog.ssdnodes.com/blog/wp-content/uploads/2017/09/data-model-4.png)
+* ![Graph5](https://www.pipperr.de/dokuwiki/lib/exe/fetch.php?cache=&w=826&h=442&tok=c77f87&media=prog:git_file_status_v01.png)
+* ![Graph6](http://www.brianadvent.com/wp-content/uploads/2016/04/GitDiagram.png)
+* ![Graph7](https://camo.githubusercontent.com/6d599db858665e9813a8103f356678c8c5e4e3e4/687474703a2f2f6934332e74696e797069632e636f6d2f32726d773769782e706e67)
