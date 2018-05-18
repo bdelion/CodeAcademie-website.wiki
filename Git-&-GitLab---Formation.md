@@ -11,6 +11,11 @@
 * https://stackoverflow.com/questions/33132082/git-rebase-between-merges-results-in-conflicts-in-completely-unrelated-files
 * http://www.hostingadvice.com/how-to/git-merge-rebase/
 
+# GitLab & CI
+
+* [Tuto](https://about.gitlab.com/2016/12/14/continuous-delivery-of-a-spring-boot-application-with-gitlab-ci-and-kubernetes/)
+* Voir aussi avec GitHub qui propose une solution gratuite, ce qui permet de tester
+
 # Git schémas
 
 * ![Graph1](https://blog.podrezo.com/wp-content/uploads/2014/09/git-operations.png)
