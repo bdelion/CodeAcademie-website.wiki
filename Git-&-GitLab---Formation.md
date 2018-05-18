@@ -1,3 +1,11 @@
+> Promotion ENI
+En tant que stagiaire ENI service,
+vous bénéficiez de 25% de réduction
+sur votre prochaine commande de livres numériques ou vidéos Editions ENI !
+Code promo : STAGENIS
+Pour en bénéficier, commander sur le site des Editions ENI et ajouter le code promotionnel dans l’emplacement prévu à cet effet sur : www.editions-eni.fr.
+Offre personnelle, réservée aux stagiaires d’ENI Service, valable une seule fois sur votre prochaine commande de livres numériques ou vidéos commandées sur le site Editions ENI.
+
 # Notes prises en formation
 
 * https://maltronic.io/2015/06/10/git-workflow-for-sprint-projects/
