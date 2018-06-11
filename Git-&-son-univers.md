@@ -139,3 +139,7 @@ index ac0e67e..9ecdb3c 100644
 ```
 git push origin [name_of_your_new_branch]
 ```
+* Mettre à jour son local après des Pull/Merge Request avec suppression de branches
+```
+git fetch --all --prune
+```
