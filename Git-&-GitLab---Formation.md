@@ -19,6 +19,10 @@ Offre personnelle, réservée aux stagiaires d’ENI Service, valable une seule 
 * https://stackoverflow.com/questions/33132082/git-rebase-between-merges-results-in-conflicts-in-completely-unrelated-files
 * http://www.hostingadvice.com/how-to/git-merge-rebase/
 
+# Autres sources
+
+* https://www.miximum.fr/blog/enfin-comprendre-git/
+
 # GitLab & CI
 
 * [Tuto](https://about.gitlab.com/2016/12/14/continuous-delivery-of-a-spring-boot-application-with-gitlab-ci-and-kubernetes/)
