@@ -8,6 +8,13 @@
 * [Lignes de commande principales](https://gist.github.com/aquelito/8596717)
 ## Tester Git en ligne :
 * CodeSchool : [tryGit](https://try.github.io)
+## GitFlow
+### Aide mémoire en français :
+* https://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html#getting_started
+### Autre resource plus poussée :
+* https://github.com/nvie/gitflow/wiki/Command-Line-Arguments
+## Égailler les commits
+* https://gitmoji.carloscuesta.me/
 ## Ouverture d'un repositorie :
 * A partir d'un dossier existant :
 ```bash
