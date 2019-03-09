@@ -10,3 +10,5 @@ graph TD
     ApiAssembly(fa:fa-archive api-assembly)-->|parent| PomMaifParent
     ApiAssembly-->|item| ApiXmlAssembly[fa:fa-item api-assembly.xml]
 ```
+ce qui donne  
+![](https://github.com/bdelion/CodeAcademie-website/blob/master/images/Mermaid%20graph.png)
