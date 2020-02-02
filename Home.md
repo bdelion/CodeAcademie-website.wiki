@@ -23,3 +23,4 @@ Liens vers ce site : [https://bdelion.github.io/CodeAcademie-website/](https://b
   * [RequestBin Fullcontact](http://requestbin.fullcontact.com/)
   * [RequestBin](https://requestb.in/)
 * Badges pour illustrer rapidement les status d'un projet : [Shields](http://shields.io/)
+* Icons CSS : [500+ CSS Icons](https://css.gg/app)
